@@ -1,3 +1,10 @@
+# Portfólio (antigo — Create React App + TypeScript)
+
+Portfólio pessoal de Luis Henrique Vieira de Oliveira (seções: Sobre, Projetos e Sidebar), feito com Create React App + TypeScript. Versão antiga — o portfólio atual é o [Cyberfolio](https://cyberfolio-five.vercel.app/).
+
+---
+
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
